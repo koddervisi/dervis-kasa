@@ -1,0 +1,5 @@
+node_modules
+dist
+clips_staging
+*.local
+.DS_Store
